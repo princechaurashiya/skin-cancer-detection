@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+
+# ML Models
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.pth
+*.pt
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+._*
+
+# Logs
+*.log
+logs/
+
+# Temp
+*.tmp
+*.bak
+temp/
+
+# Output
+figures/
+plots/
+results/
+output/
+
+# Project specific
+real_images/
+predictions/
+check_gitignore.py
